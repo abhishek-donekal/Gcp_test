@@ -1,0 +1,10 @@
+# NEVER commit license files or credentials
+*.sid
+*.setinit
+license*
+*license*
+*.json.key
+service-account*.json
+*.pem
+*.key
+.env
